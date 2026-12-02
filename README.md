@@ -118,7 +118,3 @@ I'm a junior at Lenoir-Rhyne University majoring in cybersecurity. I enjoy hands
 ## ⚠️ Disclaimer
 
 All work in this repository was completed in controlled lab or personal cloud environments using authorized, simulated, or course-provided datasets. The honeypot configuration was intentionally insecure for research purposes and was shut down after the project. Do not replicate it on systems you do not own or without proper safeguards.
-
----
-
-© 2026 Keith Galway · Licensed under the [MIT License](./LICENSE)
