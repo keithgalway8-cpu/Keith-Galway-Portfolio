@@ -112,21 +112,12 @@ I built a honeypot in Microsoft Azure to attract and log attacker activity, and 
 
 ## 🙋 About Me
 
-I'm a junior at Lenoir-Rhyne University majoring in cybersecurity. I enjoy hands-on work where I can build something, break it, and learn how it behaves, from recovering deleted files to monitoring a live cloud system. I'm interested in [digital forensics / incident response / SOC analysis] and I'm looking for [internship / entry-level opportunities] in [area]. *(Add certifications, clubs, or competitions here.)*
-
+I'm a junior at Lenoir-Rhyne University majoring in cybersecurity. I enjoy hands-on work where I can build something, break it, and learn how it behaves, from recovering deleted files to monitoring a live cloud system. I'm interested in digital forensics, incident response and SOC analysis. I'm looking for internship opportunities in both the Washington, D.C and Charlotte areas. 
 ---
 
 ## ⚠️ Disclaimer
 
 All work in this repository was completed in controlled lab or personal cloud environments using authorized, simulated, or course-provided datasets. The honeypot configuration was intentionally insecure for research purposes and was shut down after the project. Do not replicate it on systems you do not own or without proper safeguards.
-
----
-
-## 📬 Contact
-
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-link](https://linkedin.com/in/your-link)
-- Email: your.email@example.com
 
 ---
 
