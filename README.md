@@ -50,7 +50,6 @@ Welcome to my portfolio. I'm a junior at Lenoir-Rhyne University studying cybers
 ```
 Cybersecurity-Portfolio/
 ├── README.md
-├── LICENSE
 ├── forensic-imaging/
 │   └── Forensic_Imaging_Report.pdf
 ├── file-carving/
@@ -150,4 +149,4 @@ All work in this repository was completed in controlled lab or personal cloud en
 
 ---
 
-© 2026 Keith Galway · Licensed under the [MIT License](./LICENSE)
+© 2026 Keith Galway. All rights reserved.
