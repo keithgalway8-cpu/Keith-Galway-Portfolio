@@ -7,8 +7,8 @@ This repository collects my cyberforensics labs and a final project from Network
 
 ## 📂 Quick Links
 
-- [Forensics Labs](./forensics-labs/)
-- [Final Project: Azure Honeypot & Microsoft Sentinel](./final-project/)
+- [Forensics Labs](#-summary)
+- [Final Project: Azure Honeypot & Microsoft Sentinel](./KGCSFinal/)
 - [About Me](#-about-me)
 - [Contact](#-contact)
 
@@ -24,11 +24,11 @@ Welcome to my portfolio. I'm a junior at Lenoir-Rhyne University studying cybers
 
 | Project | Focus | Tools |
 |---|---|---|
-| [Forensic Imaging](./forensics-labs/01-forensic-imaging/) | Creating a forensic image and adding it to an evidence tree | FTK Imager |
-| [Lab 3: File Carving](./forensics-labs/02-file-carving/) | Recovering a permanently deleted JPG from unallocated space | FTK Imager, Autopsy |
-| [Lab 4: Overwriting & Fragmentation](./forensics-labs/03-overwrite-fragmentation/) | How data damage, overwriting, and fragmentation affect recovery | HxD, Autopsy |
-| [Forensic Artifact Analysis](./forensics-labs/04-forensic-artifacts/) | Reconstructing a timeline from Windows artifacts in a disk image | Autopsy |
-| [Final Project: Azure Honeypot](./final-project/) | Cloud VM honeypot with log collection and SIEM monitoring | Azure, Microsoft Sentinel |
+| [Forensic Imaging](./forensic-imaging/) | Creating a forensic image and adding it to an evidence tree | FTK Imager |
+| [Lab 3: File Carving](./file-carving/) | Recovering a permanently deleted JPG from unallocated space | FTK Imager, Autopsy |
+| [Lab 4: Overwriting & Fragmentation](./overwrite-fragmentation/) | How data damage, overwriting, and fragmentation affect recovery | HxD, Autopsy |
+| [Forensic Artifact Analysis](./forensic-artifcats/) | Reconstructing a timeline from Windows artifacts in a disk image | Autopsy |
+| [Final Project: Azure Honeypot](./KGCSFinal/) | Cloud VM honeypot with log collection and SIEM monitoring | Azure, Microsoft Sentinel |
 
 ---
 
@@ -51,16 +51,15 @@ Welcome to my portfolio. I'm a junior at Lenoir-Rhyne University studying cybers
 Cybersecurity-Portfolio/
 ├── README.md
 ├── LICENSE
-├── forensics-labs/
-│   ├── 01-forensic-imaging/
-│   │   └── Forensic_Imaging_Report.pdf
-│   ├── 02-file-carving/
-│   │   └── Lab3_File_Carving_Report.pdf
-│   ├── 03-overwrite-fragmentation/
-│   │   └── Lab4_Overwriting_and_Fragmentation_Report.pdf
-│   └── 04-forensic-artifacts/
-│       └── Forensic_Artifact_Analysis_Report.pdf
-└── final-project/
+├── forensic-imaging/
+│   └── Forensic_Imaging_Report.pdf
+├── file-carving/
+│   └── Lab3_File_Carving_Report.pdf
+├── overwrite-fragmentation/
+│   └── Lab4_Overwriting_and_Fragmentation_Report.pdf
+├── forensic-artifcats/
+│   └── Forensic_Artifact_Analysis_Report.pdf
+└── KGCSFinal/
     └── KGCSFinal.pdf
 ```
 
@@ -80,14 +79,14 @@ Cybersecurity-Portfolio/
 - **Objective:** Create a forensic image and add it to the evidence tree.
 - **What I did:** Created the source files, added them to the evidence tree, generated an evidence image, and saved it to a case folder.
 - **Tools:** FTK Imager
-- 📄 [View write-up](./forensics-labs/01-forensic-imaging/Forensic_Imaging_Report.pdf)
+- 📄 [View write-up](./forensic-imaging/Forensic_Imaging_Report.pdf)
 
 ### Lab 3: File Carving
 - **Objective:** Recover a permanently deleted image using file carving.
 - **What I did:** Created a folder, added an image, and deleted it. I then created a forensic image, verified its hash, loaded it into Autopsy, and configured file carving for JPG files. The deleted image and its hex data were recovered.
 - **Key takeaway:** Deleted data often remains in unallocated space, the disk space the file system marks as free, and file signatures (unique byte patterns at the start of a file) make it possible to find and rebuild it.
 - **Tools:** FTK Imager, Autopsy
-- 📄 [View write-up](./forensics-labs/02-file-carving/Lab3_File_Carving_Report.pdf)
+- 📄 [View write-up](./file-carving/Lab3_File_Carving_Report.pdf)
 
 ### Lab 4: Overwriting & Fragmentation
 - **Objective:** See how data corruption, overwriting, and fragmentation affect recovery.
@@ -96,7 +95,7 @@ Cybersecurity-Portfolio/
   - *Lab B:* Removed a fragment from a JPG, saved the original bytes, and restored them with paste-write to repair the image.
 - **Key takeaway:** Fragmentation is an organization problem, so the data is still there but scattered. Overwriting destroys the data itself, and once new data replaces old data it cannot be reversed.
 - **Tools:** HxD, Autopsy
-- 📄 [View write-up](./forensics-labs/03-overwrite-fragmentation/Lab4_Overwriting_and_Fragmentation_Report.pdf)
+- 📄 [View write-up](./overwrite-fragmentation/Lab4_Overwriting_and_Fragmentation_Report.pdf)
 
 ### Forensic Artifact Analysis
 - **Objective:** Investigate a disk image for evidence of possible data exfiltration.
@@ -104,7 +103,7 @@ Cybersecurity-Portfolio/
 - **Findings:** A USB device connected at 21:26. Excel ran at 21:27, the related LNK file was accessed at 21:27, and the spreadsheet metadata shows activity at 21:28. Web history and the Recycle Bin held nothing relevant.
 - **Key takeaway:** These artifacts form a consistent timeline, but they do not prove the file was copied to the USB device. A single artifact can't establish intent, timestamps can be altered, and automated processes create artifacts too, so conclusions need corroboration.
 - **Tools:** Autopsy
-- 📄 [View write-up](./forensics-labs/04-forensic-artifacts/Forensic_Artifact_Analysis_Report.pdf)
+- 📄 [View write-up](./forensic-artifcats/Forensic_Artifact_Analysis_Report.pdf)
 
 ---
 
@@ -127,7 +126,7 @@ I built a honeypot in Microsoft Azure to attract and log attacker activity, and 
 
 **What I learned:** How to deploy and configure resources in Azure, how security events flow from a VM to a log repository, and how failed logins and source IPs can be tracked and visualized.
 
-📄 [View full presentation](./final-project/KGCSFinal.pdf)
+📄 [View full presentation](./KGCSFinal/KGCSFinal.pdf)
 
 ---
 
