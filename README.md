@@ -66,9 +66,9 @@ Cybersecurity-Portfolio/
 
 ## 🛠️ Skills & Tools
 
-**Skills:** Forensic imaging · Hash verification · File carving · Data recovery · Hex editing · Windows artifact analysis · Timeline reconstruction · Cloud resource configuration · Log collection and querying · Technical documentation
+**Skills:** Forensic imaging · File carving · Data recovery · Wireshark · Windows artifact analysis · Timeline reconstruction · Cloud resource configuration · Log collection and querying · Technical documentation
 
-**Tools:** FTK Imager · Autopsy · HxD · Microsoft Azure · Microsoft Sentinel · Log Analytics (KQL) · Windows Defender Firewall
+**Tools:** FTK Imager · Autopsy · Microsoft Azure · Microsoft Sentinel · Log Analytics (KQL) · Windows Defender Firewall
 
 ---
 
@@ -143,9 +143,7 @@ All work in this repository was completed in controlled lab or personal cloud en
 
 ## 📬 Contact
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-link](https://linkedin.com/in/your-link)
-- Email: your.email@example.com
+- Email: keithgalway8@gmail.com
 
 ---
 
