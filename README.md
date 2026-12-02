@@ -24,7 +24,7 @@ Welcome to my portfolio. I'm a junior at Lenoir-Rhyne University studying cybers
 
 | Project | Focus | Tools |
 |---|---|---|
-| [Lab 1: Forensic Imaging](./forensics-labs/01-forensic-imaging/) | Creating a forensic image and adding it to an evidence tree | FTK Imager |
+| [Forensic Imaging](./forensics-labs/01-forensic-imaging/) | Creating a forensic image and adding it to an evidence tree | FTK Imager |
 | [Lab 3: File Carving](./forensics-labs/02-file-carving/) | Recovering a permanently deleted JPG from unallocated space | FTK Imager, Autopsy |
 | [Lab 4: Overwriting & Fragmentation](./forensics-labs/03-overwrite-fragmentation/) | How data damage, overwriting, and fragmentation affect recovery | HxD, Autopsy |
 | [Forensic Artifact Analysis](./forensics-labs/04-forensic-artifacts/) | Reconstructing a timeline from Windows artifacts in a disk image | Autopsy |
@@ -47,7 +47,7 @@ Welcome to my portfolio. I'm a junior at Lenoir-Rhyne University studying cybers
 
 ## 🛠️ Skills & Tools
 
-**Skills:** Forensic imaging · File carving · Data recovery · Wireshark · Windows artifact analysis · Timeline reconstruction · Log collection and querying · Technical documentation
+**Skills:** Forensic imaging · Hash verification · File carving · Data recovery · Hex editing · Windows artifact analysis · Timeline reconstruction · Cloud resource configuration · Log collection and querying · Technical documentation
 
 **Tools:** FTK Imager · Autopsy · HxD · Microsoft Azure · Microsoft Sentinel · Log Analytics (KQL) · Windows Defender Firewall
 
@@ -55,18 +55,18 @@ Welcome to my portfolio. I'm a junior at Lenoir-Rhyne University studying cybers
 
 ## 🔬 Cyberforensics Labs
 
-### Lab 1: Forensic Imaging
+### Forensic Imaging
 - **Objective:** Create a forensic image and add it to the evidence tree.
 - **What I did:** Created the source files, added them to the evidence tree, generated an evidence image, and saved it to a case folder.
 - **Tools:** FTK Imager
-- 📄 [View write-up](./forensics-labs/01-forensic-imaging/FileImage.docx)
+- 📄 [View write-up](./forensics-labs/01-forensic-imaging/Forensic_Imaging_Report.docx)
 
 ### Lab 3: File Carving
 - **Objective:** Recover a permanently deleted image using file carving.
 - **What I did:** Created a folder, added an image, and deleted it. I then created a forensic image, verified its hash, loaded it into Autopsy, and configured file carving for JPG files. The deleted image and its hex data were recovered.
 - **Key takeaway:** Deleted data often remains in unallocated space, the disk space the file system marks as free, and file signatures (unique byte patterns at the start of a file) make it possible to find and rebuild it.
 - **Tools:** FTK Imager, Autopsy
-- 📄 [View write-up](./forensics-labs/02-file-carving/Lab3.docx)
+- 📄 [View write-up](./forensics-labs/02-file-carving/Lab3_File_Carving_Report.docx)
 
 ### Lab 4: Overwriting & Fragmentation
 - **Objective:** See how data corruption, overwriting, and fragmentation affect recovery.
@@ -75,7 +75,7 @@ Welcome to my portfolio. I'm a junior at Lenoir-Rhyne University studying cybers
   - *Lab B:* Removed a fragment from a JPG, saved the original bytes, and restored them with paste-write to repair the image.
 - **Key takeaway:** Fragmentation is an organization problem, so the data is still there but scattered. Overwriting destroys the data itself, and once new data replaces old data it cannot be reversed.
 - **Tools:** HxD, Autopsy
-- 📄 [View write-up](./forensics-labs/03-overwrite-fragmentation/Lab4_CSC.docx)
+- 📄 [View write-up](./forensics-labs/03-overwrite-fragmentation/Lab4_Overwriting_and_Fragmentation_Report.docx)
 
 ### Forensic Artifact Analysis
 - **Objective:** Investigate a disk image for evidence of possible data exfiltration.
@@ -83,7 +83,7 @@ Welcome to my portfolio. I'm a junior at Lenoir-Rhyne University studying cybers
 - **Findings:** A USB device connected at 21:26. Excel ran at 21:27, the related LNK file was created at 21:27, and the spreadsheet metadata shows activity at 21:28. Web history and the Recycle Bin held nothing relevant.
 - **Key takeaway:** These artifacts form a consistent timeline, but they do not prove the file was copied to the USB device. A single artifact can't establish intent, timestamps can be altered, and automated processes create artifacts too, so conclusions need corroboration.
 - **Tools:** Autopsy
-- 📄 [View write-up](./forensics-labs/04-forensic-artifacts/Forensic_Artifact.docx)
+- 📄 [View write-up](./forensics-labs/04-forensic-artifacts/Forensic_Artifact_Analysis_Report.docx)
 
 ---
 
@@ -112,9 +112,22 @@ I built a honeypot in Microsoft Azure to attract and log attacker activity, and 
 
 ## 🙋 About Me
 
-I'm a junior at Lenoir-Rhyne University majoring in cybersecurity. I enjoy hands-on work where I can build something, break it, and learn how it behaves, from recovering deleted files to monitoring a live cloud system. I'm interested in digital forensics, incident response and SOC analysis. I'm looking for internship opportunities in both the Washington, D.C and Charlotte areas. 
+I'm a junior at Lenoir-Rhyne University majoring in cybersecurity. I enjoy hands-on work where I can build something, break it, and learn how it behaves, from recovering deleted files to monitoring a live cloud system. I'm interested in digital forensics, incident response and SOC analysis. I'm looking for internship opportunities in both the Washington, D.C. and Charlotte areas.
+
 ---
 
 ## ⚠️ Disclaimer
 
 All work in this repository was completed in controlled lab or personal cloud environments using authorized, simulated, or course-provided datasets. The honeypot configuration was intentionally insecure for research purposes and was shut down after the project. Do not replicate it on systems you do not own or without proper safeguards.
+
+---
+
+## 📬 Contact
+
+- GitHub: [@your-username](https://github.com/your-username)
+- LinkedIn: [your-link](https://linkedin.com/in/your-link)
+- Email: your.email@example.com
+
+---
+
+© 2026 Keith Galway · Licensed under the [MIT License](./LICENSE)
