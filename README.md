@@ -47,7 +47,7 @@ Welcome to my portfolio. I'm a junior at Lenoir-Rhyne University studying cybers
 
 ## 🛠️ Skills & Tools
 
-**Skills:** Forensic imaging · Hash verification · File carving · Data recovery · Hex editing · Windows artifact analysis · Timeline reconstruction · Cloud resource configuration · Log collection and querying · Technical documentation
+**Skills:** Forensic imaging · File carving · Data recovery · Windows artifact analysis · Timeline reconstruction · Wireshark · Log collection and querying · Technical documentation · SQL 
 
 **Tools:** FTK Imager · Autopsy · HxD · Microsoft Azure · Microsoft Sentinel · Log Analytics (KQL) · Windows Defender Firewall
 
