@@ -188,9 +188,7 @@ Keith-Galway-Portfolio/
 
 ## Contact
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-link](https://linkedin.com/in/your-link)
-- Email: your.email@example.com
+- Email: keithgalway8@gmail.com
 
 ---
 
