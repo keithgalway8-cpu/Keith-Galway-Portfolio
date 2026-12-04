@@ -79,7 +79,7 @@ Every tool listed below is one I have used in a course project.
 
 **Skills developed:** Interpreting Windows artifacts, building a timeline from multiple sources, and recognizing that a single artifact cannot establish intent. Timestamps can be altered, and automated processes create artifacts too, so conclusions need corroboration.
 
-📄 [Full report](./forensic-artifcats/Forensic_Artifact_Analysis_Report.pdf)
+📄 [Full report](./forensic-artifacts/Forensic_Artifact_Analysis_Report.pdf)
 
 ---
 
@@ -178,7 +178,7 @@ Keith-Galway-Portfolio/
 │   └── Lab3_File_Carving_Report.pdf
 ├── overwrite-fragmentation/
 │   └── Lab4_Overwriting_and_Fragmentation_Report.pdf
-├── forensic-artifcats/
+├── forensic-artifacts/
 │   └── Forensic_Artifact_Analysis_Report.pdf
 └── KGCSFinal/
     └── KGCSFinal.pdf
